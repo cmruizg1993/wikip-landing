@@ -1,0 +1,21 @@
+IMAGEN PROMOCIONAL 2 - OFERTA INTERNET FIBRA ÓPTICA
+====================================================
+
+Esta imagen debe contener la promoción mostrada en la segunda imagen que enviaste:
+- Wikip.Net con logo en la parte superior
+- TV mostrando deportes
+- "WIKIP TV 200 MEGAS" 
+- "POR SOLO $23.99"
+- "Instalación Gratis"
+- "+50 CANALES EN TU TV CON ZAPPING"
+- "INTERNET 100% FIBRA ÓPTICA"
+- Logos de canales de Zapping en la parte inferior
+- Elementos gráficos de fibra óptica
+
+Dimensiones recomendadas: 1920x1080px o 1600x900px
+Formato: JPG o PNG
+
+INSTRUCCIONES PARA REEMPLAZAR:
+1. Guarda la imagen promocional como "promo-2.jpg"
+2. Colócala en la carpeta /public/wikip-assets/
+3. Elimina este archivo placeholder

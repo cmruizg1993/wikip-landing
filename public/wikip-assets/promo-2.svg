@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="fiber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="33%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="66%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="100%" height="100%" fill="url(#bg2)"/>
+  
+  <!-- Header -->
+  <text x="800" y="80" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="48" font-weight="bold">Wikip.Net</text>
+  <text x="800" y="120" text-anchor="middle" fill="#87CEEB" font-family="Arial, sans-serif" font-size="24">Evoluciona tu conexión a internet</text>
+  
+  <!-- Main TV Box -->
+  <rect x="100" y="180" width="350" height="250" fill="#000" stroke="#333" stroke-width="6" rx="15"/>
+  <rect x="115" y="195" width="320" height="220" fill="#1e40af" rx="8"/>
+  <text x="275" y="290" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20">📺 DEPORTES HD</text>
+  <text x="275" y="315" text-anchor="middle" fill="#fbbf24" font-family="Arial, sans-serif" font-size="16">Copa Zapping</text>
+  
+  <!-- Game Controller -->
+  <ellipse cx="275" cy="380" rx="40" ry="25" fill="#333"/>
+  <circle cx="260" cy="380" r="8" fill="#666"/>
+  <circle cx="290" cy="380" r="8" fill="#666"/>
+  
+  <!-- Main Offer Box -->
+  <rect x="500" y="180" width="450" height="120" fill="white" stroke="#0ea5e9" stroke-width="4" rx="15"/>
+  <text x="725" y="210" text-anchor="middle" fill="#1e40af" font-family="Arial, sans-serif" font-size="24" font-weight="bold">WIKIP TV</text>
+  <text x="725" y="250" text-anchor="middle" fill="#0ea5e9" font-family="Arial, sans-serif" font-size="56" font-weight="bold">200</text>
+  <text x="725" y="285" text-anchor="middle" fill="#f59e0b" font-family="Arial, sans-serif" font-size="20" font-weight="bold">MEGAS</text>
+  
+  <!-- Price Box -->
+  <rect x="1000" y="180" width="200" height="120" fill="#8b5cf6" rx="15"/>
+  <text x="1100" y="210" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16">POR SOLO</text>
+  <text x="1100" y="250" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="bold">$23.99</text>
+  
+  <!-- Installation -->
+  <text x="800" y="360" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="32" font-weight="bold">Instalación Gratis</text>
+  
+  <!-- Channels -->
+  <text x="800" y="410" text-anchor="middle" fill="#87CEEB" font-family="Arial, sans-serif" font-size="24">+50 CANALES EN TU TV CON</text>
+  
+  <!-- Zapping logo -->
+  <rect x="600" y="430" width="400" height="60" fill="#000" rx="8"/>
+  <text x="800" y="470" text-anchor="middle" fill="#ff1744" font-family="Arial, sans-serif" font-size="36" font-weight="bold">ZAPPING</text>
+  
+  <!-- Fiber Optic Section -->
+  <rect x="200" y="520" width="1200" height="100" fill="url(#fiber)" rx="15"/>
+  <text x="800" y="550" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">INTERNET</text>
+  <text x="800" y="580" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="36" font-weight="bold">100% FIBRA ÓPTICA</text>
+  
+  <!-- Fiber cables visualization -->
+  <line x1="50" y1="570" x2="200" y2="570" stroke="url(#fiber)" stroke-width="8"/>
+  <line x1="1400" y1="570" x2="1550" y2="570" stroke="url(#fiber)" stroke-width="8"/>
+  
+  <!-- Channel logos section -->
+  <rect x="100" y="680" width="1400" height="150" fill="#1a1a1a" rx="10"/>
+  <text x="800" y="710" text-anchor="middle" fill="#ff1744" font-family="Arial, sans-serif" font-size="24" font-weight="bold">ZAPPING</text>
+  <text x="800" y="740" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18">AMC • ANTENA 3 • CARACOL • FILM&amp;ARTS • RCN</text>
+  <text x="800" y="765" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18">GALAVISIÓN • FOX NEWS • BLOOMBERG • NHK • TELESUR</text>
+  <text x="800" y="790" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18">CGTN • AL JAZEERA • MAS CHIC • DISCOVERY • NATGEO</text>
+  
+</svg>
